@@ -1,0 +1,27 @@
+body{
+font-family:Arial;
+line-height:1.6;
+}
+
+header{
+background:#333;
+color:white;
+padding:15px;
+}
+
+nav ul{
+list-style:none;
+}
+
+nav ul li{
+display:inline;
+margin:10px;
+}
+
+nav a{
+text-decoration:none;
+}
+
+img{
+width:300px;
+}
